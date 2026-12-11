@@ -2,7 +2,16 @@
 
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
 
-const hotspots = [
+type Intensity = "high" | "medium" | "low"
+
+const hotspots: Array<{
+  id: number
+  name: string
+  x: number
+  y: number
+  intensity: Intensity
+  complaints: number
+}> = [
   { id: 1, name: "MG Road", x: 45, y: 30, intensity: "high", complaints: 156 },
   { id: 2, name: "Koramangala", x: 60, y: 55, intensity: "high", complaints: 134 },
   { id: 3, name: "Indiranagar", x: 70, y: 35, intensity: "medium", complaints: 89 },
@@ -13,13 +22,13 @@ const hotspots = [
   { id: 8, name: "Marathahalli", x: 75, y: 50, intensity: "high", complaints: 112 },
 ]
 
-const intensityColors = {
+const intensityColors: Record<Intensity, string> = {
   high: "bg-chart-5/80",
   medium: "bg-chart-4/70",
   low: "bg-chart-3/60",
 }
 
-const intensityRingColors = {
+const intensityRingColors: Record<Intensity, string> = {
   high: "border-chart-5/40",
   medium: "border-chart-4/30",
   low: "border-chart-3/30",
