@@ -1,5 +1,12 @@
 # Civic Intelligence Platform
 
+[![CI](https://github.com/sujalkumar1029-gif/civic-intelligence-platform/actions/workflows/ci.yml/badge.svg)](https://github.com/sujalkumar1029-gif/civic-intelligence-platform/actions/workflows/ci.yml)
+![Next.js](https://img.shields.io/badge/Next.js-16-000000?logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-5.7-3178C6?logo=typescript&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-4-06B6D4?logo=tailwindcss&logoColor=white)
+![License](https://img.shields.io/badge/license-MIT-green)
+
 An AI-powered analytics dashboard that helps governments and organizations understand citizen concerns by analyzing feedback from social media, complaint portals, and surveys.
 
 The platform uses Natural Language Processing (NLP) and data visualization to identify major civic issues such as traffic congestion, pollution, infrastructure problems, and public grievances.
@@ -14,6 +21,12 @@ The platform uses Natural Language Processing (NLP) and data visualization to id
 * Issue hotspot visualization
 * AI-based policy insights and recommendations
 * Complaint analyzer for quick issue detection
+
+---
+
+## Status
+
+This repository is a **front-end prototype**. The dashboard runs on sample complaint data defined in the components; the NLP/API integration described under "Future Improvements" is not wired up yet. The UI, charts, and interaction flows are complete enough to demo.
 
 ---
 
@@ -40,7 +53,7 @@ Frontend
 
 Data Visualization
 
-* Chart.js / Recharts
+* Recharts 2.15
 
 AI / NLP (planned integration)
 
@@ -77,15 +90,17 @@ public/
 
 ## Getting Started
 
-Install dependencies:
+**Requirements:** Node.js 20.9 or newer.
 
-```
-npm install
+Install dependencies from the lockfile:
+
+```bash
+npm ci
 ```
 
 Run the development server:
 
-```
+```bash
 npm run dev
 ```
 
@@ -93,6 +108,13 @@ Open the application in your browser:
 
 ```
 http://localhost:3000
+```
+
+Type-check and build for production:
+
+```bash
+npm run typecheck
+npm run build
 ```
 
 ---
@@ -135,4 +157,4 @@ B.Tech CSE (AI & ML)
 
 ## License
 
-This project is for educational and research purposes.
+MIT — see [LICENSE](LICENSE).
